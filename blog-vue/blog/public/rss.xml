@@ -5,6 +5,34 @@
     <link>https://suhao07.github.io</link>
     <description>记录技术、研究、生活与兴趣</description>
     <item>
+      <title>Robotics</title>
+      <link>https://suhao07.github.io/#/articles/robotics</link>
+      <guid>https://suhao07.github.io/#/articles/robotics</guid>
+      <pubDate>Tue, 11 Aug 2026 16:00:00 GMT</pubDate>
+      <description>这里记录我在机器人相关领域学习的知识和技术。</description>
+    </item>
+    <item>
+      <title>MoT</title>
+      <link>https://suhao07.github.io/#/articles/mixture-of-transformer</link>
+      <guid>https://suhao07.github.io/#/articles/mixture-of-transformer</guid>
+      <pubDate>Sun, 09 Aug 2026 16:00:00 GMT</pubDate>
+      <description>MoT原理及相关实践。</description>
+    </item>
+    <item>
+      <title>Diffusion</title>
+      <link>https://suhao07.github.io/#/articles/diffusion-model</link>
+      <guid>https://suhao07.github.io/#/articles/diffusion-model</guid>
+      <pubDate>Fri, 31 Jul 2026 16:00:00 GMT</pubDate>
+      <description>Diffusion原理及相关实践。</description>
+    </item>
+    <item>
+      <title>OPD</title>
+      <link>https://suhao07.github.io/#/articles/on-policy-distillation</link>
+      <guid>https://suhao07.github.io/#/articles/on-policy-distillation</guid>
+      <pubDate>Fri, 31 Jul 2026 16:00:00 GMT</pubDate>
+      <description>OPD原理及相关实践。</description>
+    </item>
+    <item>
       <title>Math &amp; Coding</title>
       <link>https://suhao07.github.io/#/articles/math-and-coding</link>
       <guid>https://suhao07.github.io/#/articles/math-and-coding</guid>
@@ -17,6 +45,48 @@
       <guid>https://suhao07.github.io/#/articles/tools-and-tech</guid>
       <pubDate>Tue, 21 Jul 2026 16:00:00 GMT</pubDate>
       <description>这里记录我在日常工作和学习中使用的工具、技术和经验。</description>
+    </item>
+    <item>
+      <title>论文阅读</title>
+      <link>https://suhao07.github.io/#/articles/paper-reading</link>
+      <guid>https://suhao07.github.io/#/articles/paper-reading</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>按问题、方法、证据、局限与复现实验整理机器人学习论文。</description>
+    </item>
+    <item>
+      <title>Agent Harness</title>
+      <link>https://suhao07.github.io/#/articles/agent-harness</link>
+      <guid>https://suhao07.github.io/#/articles/agent-harness</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>围绕执行、失败诊断、改进和回归验证，整理机器人 Agent 的系统设计与实验笔记。</description>
+    </item>
+    <item>
+      <title>Mobile Manipulation</title>
+      <link>https://suhao07.github.io/#/articles/mobile-manipulation</link>
+      <guid>https://suhao07.github.io/#/articles/mobile-manipulation</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>从导航走向操作，整理移动底盘与机械臂协同、任务规划、接触与失败恢复。</description>
+    </item>
+    <item>
+      <title>VLA/WAM</title>
+      <link>https://suhao07.github.io/#/articles/vla-wam</link>
+      <guid>https://suhao07.github.io/#/articles/vla-wam</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>整理视觉语言动作模型、世界动作模型的动作表示、训练、部署与反馈学习。</description>
+    </item>
+    <item>
+      <title>GEN-1.5：具身基础模型中的 In-Context Learning</title>
+      <link>https://suhao07.github.io/#/articles/gen-1-5-embodied-in-context-learning-analysis</link>
+      <guid>https://suhao07.github.io/#/articles/gen-1-5-embodied-in-context-learning-analysis</guid>
+      <pubDate>Tue, 18 Aug 2026 16:00:00 GMT</pubDate>
+      <description>分析 GEN-1.5 具身基础模型中的 In-Context Learning 与 Physical Prompting。</description>
+    </item>
+    <item>
+      <title>ROS</title>
+      <link>https://suhao07.github.io/#/articles/ros</link>
+      <guid>https://suhao07.github.io/#/articles/ros</guid>
+      <pubDate>Tue, 11 Aug 2026 16:00:00 GMT</pubDate>
+      <description>这里记录我在机器人通信与操作系统相关领域学习的知识和技术。</description>
     </item>
     <item>
       <title>如何进行论文写作</title>
