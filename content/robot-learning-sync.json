@@ -30,6 +30,20 @@
       "notion_page_id": "4280a24e-a13e-8186-8486-ea338a8d8b39",
       "notion_url": "https://app.notion.com/p/4280a24ea13e81868486ea338a8d8b39?pvs=204",
       "blog_url": "https://suhao07.github.io/#/articles/paper-reading"
+    },
+    {
+      "slug": "agentic-robotics-harness-principles",
+      "file": "content/posts/robot-learning/agentic-robotics-harness-principles.md",
+      "notion_page_id": "4290a24e-a13e-8157-81cf-c2aecedee86f",
+      "notion_url": "https://app.notion.com/p/4290a24ea13e815781cfc2aecedee86f?pvs=204",
+      "blog_url": "https://suhao07.github.io/#/articles/agentic-robotics-harness-principles"
+    },
+    {
+      "slug": "robotics-rsi-related-work",
+      "file": "content/posts/robot-learning/robotics-rsi-related-work.md",
+      "notion_page_id": "4290a24e-a13e-814e-80fc-d8f8e6641fa4",
+      "notion_url": "https://app.notion.com/p/4290a24ea13e814e80fcd8f8e6641fa4?pvs=204",
+      "blog_url": "https://suhao07.github.io/#/articles/robotics-rsi-related-work"
     }
   ]
 }

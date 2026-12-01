@@ -49,6 +49,11 @@ published: true
 - [ ] 对比固定重试、规则恢复与 Agent 恢复。
 - [ ] 写一份包含旧任务回归的改进报告。
 
+## 已完成的原理文档
+
+- [Agentic Robotics Harness：核心原理、系统设计与前沿工作](https://suhao07.github.io/#/articles/agentic-robotics-harness-principles)
+- [Mobile Manipulation RSI：核心原理、相关工作与实验设计](https://suhao07.github.io/#/articles/robotics-rsi-related-work)
+
 ## 主题导航
 
 - [Agent Harness](https://suhao07.github.io/#/articles/agent-harness)

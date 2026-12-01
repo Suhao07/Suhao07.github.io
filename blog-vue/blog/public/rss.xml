@@ -61,11 +61,25 @@
       <description>围绕执行、失败诊断、改进和回归验证，整理机器人 Agent 的系统设计与实验笔记。</description>
     </item>
     <item>
+      <title>Agentic Robotics Harness：核心原理、系统设计与前沿工作</title>
+      <link>https://suhao07.github.io/#/articles/agentic-robotics-harness-principles</link>
+      <guid>https://suhao07.github.io/#/articles/agentic-robotics-harness-principles</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>从执行状态、技能契约、失败诊断和回归验证理解机器人 Harness，并对照近期系统与技术报告。</description>
+    </item>
+    <item>
       <title>Mobile Manipulation</title>
       <link>https://suhao07.github.io/#/articles/mobile-manipulation</link>
       <guid>https://suhao07.github.io/#/articles/mobile-manipulation</guid>
       <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
       <description>从导航走向操作，整理移动底盘与机械臂协同、任务规划、接触与失败恢复。</description>
+    </item>
+    <item>
+      <title>Mobile Manipulation RSI：核心原理、相关工作与实验设计</title>
+      <link>https://suhao07.github.io/#/articles/robotics-rsi-related-work</link>
+      <guid>https://suhao07.github.io/#/articles/robotics-rsi-related-work</guid>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <description>以移动、抓取、搬运与放置为主线，区分在线恢复和跨轮自改进，分析 MobiAgent 等工作及可验证的研究方案。</description>
     </item>
     <item>
       <title>VLA/WAM</title>

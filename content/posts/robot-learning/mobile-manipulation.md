@@ -60,6 +60,11 @@ published: true
 - [ ] 完成一个操作 baseline。
 - [ ] 对比恢复策略，并检查整条任务链的退化。
 
+## 已完成的原理文档
+
+- [Agentic Robotics Harness：核心原理、系统设计与前沿工作](https://suhao07.github.io/#/articles/agentic-robotics-harness-principles)
+- [Mobile Manipulation RSI：核心原理、相关工作与实验设计](https://suhao07.github.io/#/articles/robotics-rsi-related-work)
+
 ## 主题导航
 
 - [Agent Harness](https://suhao07.github.io/#/articles/agent-harness)
