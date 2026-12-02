@@ -48,12 +48,19 @@ published: true
 
 以下是本文用于组织系统的记号，并非某篇论文的原公式：
 
-```text
-S_k = {策略 θ_k，Harness H_k，技能/经验 M_k，改进器 U_k}
-D_k = 用当前系统执行任务得到的轨迹与反馈
-候选版本 S'_k = U_k(S_k, D_k, 开发集, 本轮预算)
-S_(k+1) = 候选通过独立回归门槛 ? S'_k : S_k
-```
+$
+\begin{aligned}
+S_k &= (\theta_k, H_k, M_k, U_k) \\
+S'_k &= U_k(S_k, D_k, \mathcal{D}_{\mathrm{dev}}, B_k) \\
+S_{k+1} &=
+\begin{cases}
+S'_k, & \text{候选通过独立回归门槛} \\
+S_k, & \text{候选未通过}
+\end{cases}
+\end{aligned}
+$
+
+其中，$\theta_k$、$H_k$、$M_k$、$U_k$ 分别表示策略、Harness、技能与经验、改进器。$D_k$ 是当前系统执行任务得到的轨迹与反馈，$\mathcal{D}_{\mathrm{dev}}$ 是开发集，$B_k$ 是本轮预算。
 
 当 U 本身依赖逐轮积累的“哪些修改曾有效、为什么无效”的记录时，改进过程也可以变化。但要证明这种变化有价值，应比较 **固定改进器与带改进记忆的改进器**，而不是只画最终成功率。
 
