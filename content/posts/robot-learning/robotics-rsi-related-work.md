@@ -48,7 +48,7 @@ published: true
 
 以下是本文用于组织系统的记号，并非某篇论文的原公式：
 
-$
+$$
 \begin{aligned}
 S_k &= (\theta_k, H_k, M_k, U_k) \\
 S'_k &= U_k(S_k, D_k, \mathcal{D}_{\mathrm{dev}}, B_k) \\
@@ -58,7 +58,7 @@ S'_k, & \text{候选通过独立回归门槛} \\
 S_k, & \text{候选未通过}
 \end{cases}
 \end{aligned}
-$
+$$
 
 其中，$\theta_k$、$H_k$、$M_k$、$U_k$ 分别表示策略、Harness、技能与经验、改进器。$D_k$ 是当前系统执行任务得到的轨迹与反馈，$\mathcal{D}_{\mathrm{dev}}$ 是开发集，$B_k$ 是本轮预算。
 
